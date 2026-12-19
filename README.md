@@ -1,6 +1,6 @@
  
 <p align="center">
-  <h1 align="center">CyberSecure Traffic Light Controller</h1>
+  <h1 align="center">Password Protected Traffic Light Controller</h1>
 </p>
 
 <p align="center">
