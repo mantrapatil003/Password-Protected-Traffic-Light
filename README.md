@@ -46,20 +46,7 @@ It demonstrates how authentication and access control can be applied to embedded
 - Serial Communication
 - LED Indicators
 
-##  Project Structure
 
-```text
-CyberSecure-Traffic-Light/
-│
-├── CyberSecure_Traffic_Controller.ino
-├── README.md
-├── SECURITY.md
-├── LICENSE
-│
-└── images/
-    ├── project_setup.jpg
-    └── circuit_diagram.png
-```
 
 ##  Hardware Components
 
