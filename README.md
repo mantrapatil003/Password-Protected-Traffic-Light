@@ -109,6 +109,8 @@ After successful authentication:
 | `STOP` | Stop automatic mode |
 | `5` / `LOGOUT` | End the session |
 
+<img width="800" height="600" alt="WhatsApp Image 2026-12-19 at 4 11 01 PM" src="https://github.com/user-attachments/assets/1b9096b5-49f3-47fb-bdfb-b44672442f67" />
+
 ##  Cybersecurity Concepts Demonstrated
 
 - User authentication
