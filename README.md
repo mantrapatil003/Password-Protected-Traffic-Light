@@ -118,6 +118,7 @@ After successful authentication:
 - Failed login attempt monitoring
 - Temporary account lockout
 - Session management
+<img width="317" height="285" alt="image" src="https://github.com/user-attachments/assets/682629da-4597-4837-9e28-5b29c56415dd" />
 
 **Security Note:** This is an educational prototype. The password stored in Arduino firmware is not strongly protected, and USB serial communication is not encrypted. Do not use real or personal passwords.
 
