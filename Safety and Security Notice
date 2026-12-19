@@ -1,0 +1,7 @@
+## Safety and Security Notice
+
+CyberSecure Traffic Light Controller is an educational Arduino Uno prototype developed to demonstrate basic cybersecurity concepts, including password authentication, access control, and security lockout.
+
+**Disclaimer:** This project is intended strictly for learning and demonstration purposes. It must not be connected to or used to control real-world traffic signals or public infrastructure.
+
+Do not publish passwords, private credentials, or sensitive demonstration information in this repository.
