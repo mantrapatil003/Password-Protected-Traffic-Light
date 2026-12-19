@@ -109,7 +109,7 @@ Click the Upload button.
 - Set baud rate to `9600`.
 - Use the Serial Monitor to enter the password and control the traffic lights.
 
-## 💻 Available Commands
+##  Available Commands
 
 After successful authentication:
 
